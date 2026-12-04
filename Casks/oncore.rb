@@ -1,6 +1,6 @@
 cask "oncore" do
-  version "1.8.11"
-  sha256 "ff627a877ec6f5d21e86216e175f892ea77b568af55e9ef0b5c46e11a094e18f"
+  version "1.8.12"
+  sha256 "ca193ad038e8def203982f6802947ad7658f5c3ae602211218438a0c02cba0ad"
 
   url "https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v#{version}/Oncore-#{version}-mac-arm64.dmg"
   name "Oncore"
